@@ -256,21 +256,36 @@ a {
   text-decoration: none;
 }
 
-.brand svg {
-  width: 26px;
-  height: 26px;
-  fill: currentColor;
-  stroke: currentColor;
-  stroke-width: 2;
+.monogram {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid currentColor;
+  border-radius: 9px;
+  font-family: var(--display);
+  font-size: 0.86rem;
+  font-weight: 800;
+  font-variation-settings: 'opsz' 14;
+  letter-spacing: -0.04em;
+  line-height: 1;
 }
 
-.brand svg path {
-  fill: none;
+/* The same saffron node that marks the current role in the history graph */
+.monogram i {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--saffron);
+  box-shadow: 0 0 0 2.5px var(--night);
 }
 
-.brand svg circle:nth-of-type(3) {
-  fill: var(--saffron);
-  stroke: none;
+.site-header:not(.is-dark) .monogram i {
+  box-shadow: 0 0 0 2.5px var(--paper);
 }
 
 .site-nav {
@@ -317,10 +332,10 @@ a {
 
 .hero-portrait {
   position: absolute;
-  top: 0;
-  right: max(0px, calc((100vw - var(--max)) / 2 - 4rem));
+  top: calc(var(--header) + 1.5rem);
+  right: max(0px, calc((100vw - var(--max)) / 2 - 7rem));
   bottom: 0;
-  width: min(54vw, 760px);
+  width: min(46vw, 700px);
   z-index: -1;
   animation: portrait-in 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
@@ -329,7 +344,7 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 12%;
+  object-position: 50% 0%;
 }
 
 /* Feather the photo into the black on the left and at the bottom */
@@ -340,7 +355,8 @@ a {
   background:
     linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.6) 22%, transparent 48%),
     linear-gradient(0deg, #000 0%, transparent 34%),
-    linear-gradient(270deg, #000 0%, transparent 14%);
+    linear-gradient(180deg, #000 0%, transparent 10%),
+    linear-gradient(270deg, #000 0%, transparent 16%);
 }
 
 @keyframes portrait-in {
@@ -376,7 +392,7 @@ a {
 }
 
 .hero-name {
-  font-size: clamp(4.25rem, 14.5vw, 13.5rem);
+  font-size: clamp(4.25rem, 13.5vw, 12rem);
   font-weight: 760;
   font-variation-settings: 'opsz' 96;
   line-height: 0.84;

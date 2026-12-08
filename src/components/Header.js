@@ -36,13 +36,10 @@ const Header = () => {
     <header className={`site-header${onDark ? ' is-dark' : ''}${open ? ' is-open' : ''}`}>
       <div className="wrap header-inner">
         <a className="brand" href="#top" onClick={() => setOpen(false)} aria-label="Sathvik Dandu, back to top">
-          <svg viewBox="0 0 28 28" aria-hidden="true">
-            <circle cx="8" cy="7" r="3.2" />
-            <circle cx="8" cy="21" r="3.2" />
-            <circle cx="20" cy="14" r="3.2" />
-            <path d="M8 10.2v7.6M8 17.5c0-3.5 4-3.5 9-3.5" />
-          </svg>
-          <span>Sathvik Dandu</span>
+          <span className="monogram" aria-hidden="true">
+            SD<i />
+          </span>
+          <span className="brand-name">Sathvik Dandu</span>
         </a>
         <button
           className="menu-toggle"
