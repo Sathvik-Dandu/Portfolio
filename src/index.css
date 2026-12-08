@@ -1,9 +1,0 @@
-* { box-sizing: border-box; }
-:root { --bg: #0b0d10; --panel: #11151a; --panel-2: #151b22; --text: #f1f3f4; --muted: #8d96a2; --line: rgba(217,226,235,.14); --blue: #4d7cfe; --lime: #b8ff6a; --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace; --sans: Inter, "Segoe UI", Arial, sans-serif; }
-html { scroll-behavior: smooth; scroll-padding-top: 74px; }
-body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; background-image: linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px); background-size: 64px 64px; }
-button, input, textarea { font: inherit; }
-a { color: inherit; }
-::selection { background: var(--lime); color: var(--bg); }
-:focus-visible { outline: 2px solid var(--lime); outline-offset: 4px; }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }

@@ -1,42 +1,29 @@
-# 🌟 Welcome to My Portfolio!
+# Sathvik Dandu, portfolio
 
-Hi there! 👋 I'm Sathvik Dandu, and this is my personal portfolio website—a place where code meets creativity.
+Personal site for Sathvik Dandu, software engineer in Hyderabad. Built with React (Create React App).
 
-## What is this?
-A modern, responsive React app that showcases my journey, skills, projects, and how you can reach out to me. Whether you're a recruiter, collaborator, or just curious, there's something here for you!
+## Run it locally
 
-## 🚦 Quick Start
-1. **Clone this repo:**
-   ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
-   ```
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-3. **Run locally:**
-   ```bash
-   npm start
-   ```
-   Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm install
+npm start
+```
 
-## 🧩 What's Inside?
-- **About Me** – Get to know who I am
-- **Education & Skills** – My background and what I do best
-- **Projects** – A peek at what I've built
-- **Certificates** – Proof of my learning journey
-- **Contact** – Let's connect!
+Then open http://localhost:3000.
 
-## 💡 Why this project?
-Because every coder deserves a home on the web! This site is my digital handshake to the world.
+## Edit the content
 
-## 📬 Contact
-Want to chat, collaborate, or just say hi? Use the Contact section or email me at: **dsathvik204@gmail.com**
+Everything on the page (intro, projects, history, toolkit, certifications, links) lives in
+[`src/data.js`](src/data.js). Change it there and the page updates; no component edits needed.
 
----
-## 🚀 Experience It Live
-Check out the portfolio in action:
-👉 [https://sathvikdandu.vercel.app/](https://sathvikdandu.vercel.app/)
+- `history` is drawn as a git graph, newest first. Give an entry `lane: 1` to draw it on a side branch
+  that merges back into the main line, and `current: true` to mark it as the current role.
+- The hero photo is `public/images/sathvik.jpg`.
 
-> "Building, learning, and sharing—one project at a time. Thanks for stopping by!"
+## Build
+
+```bash
+npm run build
+```
+
+The production files land in `build/`, ready for Vercel, Netlify or any static host.
